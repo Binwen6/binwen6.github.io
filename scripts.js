@@ -210,15 +210,18 @@ function createPublicationElement(publication) {
   const pubItem = document.createElement('div');
   pubItem.className = 'publication-item';
   
-  // Create thumbnail
-  const thumbnail = document.createElement('div');
-  thumbnail.className = 'pub-thumbnail';
-  thumbnail.onclick = () => openModal(publication.thumbnail);
-  
-  const thumbnailImg = document.createElement('img');
-  thumbnailImg.src = publication.thumbnail;
-  thumbnailImg.alt = `${publication.title} thumbnail`;
-  thumbnail.appendChild(thumbnailImg);
+  // Create thumbnail when an image is available.
+  if (publication.thumbnail) {
+    const thumbnail = document.createElement('div');
+    thumbnail.className = 'pub-thumbnail';
+    thumbnail.onclick = () => openModal(publication.thumbnail);
+
+    const thumbnailImg = document.createElement('img');
+    thumbnailImg.src = publication.thumbnail;
+    thumbnailImg.alt = `${publication.title} thumbnail`;
+    thumbnail.appendChild(thumbnailImg);
+    pubItem.appendChild(thumbnail);
+  }
   
   // Create content container
   const content = document.createElement('div');
@@ -307,7 +310,6 @@ function createPublicationElement(publication) {
   }
   
   // Assemble the publication item
-  pubItem.appendChild(thumbnail);
   pubItem.appendChild(content);
   
   return pubItem;

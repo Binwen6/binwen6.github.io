@@ -1,6 +1,30 @@
 {
   "publications": [
     {
+      "title": "[Modeling the Dynamic Response of a Local Auditory-Nerve Population to Cochlear-Implant Pulse Trains: From a Heterogeneous Stochastic Model to Differentiable Personalized Encoding]",
+      "authors": [
+        "Binwen Liu"
+      ],
+      "venue": "arXiv (December 2026)",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2612.20044"
+      }
+    },
+    {
+      "title": "[Structured Decoding of World States from Language Model Representations]",
+      "authors": [
+        "Binwen Liu"
+      ],
+      "venue": "arXiv (December 2026)",
+      "selected": 1,
+      "award": "",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2611.41360"
+      }
+    },
+    {
       "title": "[Epistemic Stance Flexibility Probing: Measuring Prompt-Conditioned Register Shift in Large Language Models]",
       "authors": [
         "Binwen Liu",
@@ -14,19 +38,6 @@
         "pdf": "https://arxiv.org/pdf/2607.12739",
         "certificate": "https://doi.org/10.34740/kaggle/w/77513"
       }
-    },
-    {
-      "title": "[Dual-Stream Gated External Memory Alignment for Multi-Site Major Depressive Disorder Diagnosis]",
-      "authors": [
-        "Binwen Liu*",
-        "xxx",
-        "xxx"
-      ],
-      "venue": "MICCAI 2026 (Submitted)",
-      "thumbnail": "images/thumbs/5.png",
-      "selected": 1,
-      "award": "",
-      "links": {}
     },
     {
       "title": "[EEG2MUSIC: High-Fidelity Neural Music Reconstruction via Discrete Codebook Priors]",

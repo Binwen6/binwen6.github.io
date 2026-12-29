@@ -338,6 +338,7 @@ section {
 
 .pub-content {
   flex: 1;
+  min-width: 0;
 }
 
 .pub-title {
@@ -381,7 +382,6 @@ section {
   border-radius: 4px;
   display: inline-block;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
-  white-space: nowrap;
   animation: pulse 2s infinite;
 }
 

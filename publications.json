@@ -1,6 +1,21 @@
 {
   "publications": [
     {
+      "title": "[Interpretable Behavior Planning for Long-Tail Urban Driving]",
+      "authors": [
+        "Binwen Liu",
+        "Tianyu He"
+      ],
+      "venue": "arXiv (December 2026)",
+      "thumbnail": "images/thumbs/9.png",
+      "selected": 1,
+      "award": "🏆 Second Prize — IVFC 2026 National Finals",
+      "links": {
+        "pdf": "https://arxiv.org/pdf/2612.42854",
+        "code": "https://github.com/Binwen6/ivfc-2026-iair"
+      }
+    },
+    {
       "title": "[Modeling the Dynamic Response of a Local Auditory-Nerve Population to Cochlear-Implant Pulse Trains: From a Heterogeneous Stochastic Model to Differentiable Personalized Encoding]",
       "authors": [
         "Binwen Liu"

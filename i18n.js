@@ -46,16 +46,17 @@ const I18N_ZH = {
   'pubs.showSelected': '仅显示代表作',
 
   'awards.title': '荣誉与奖项',
-  'awards.1': '🏆 冠军（元认知赛道）—— Kaggle / Google DeepMind 黑客松 "Measuring Progress Toward AGI: Cognitive Abilities"' +
+  'awards.1': '2026 中国智能车未来挑战赛（IVFC）国家决赛 二等奖（全国第三名，2026 年 12 月）',
+  'awards.2': '🏆 冠军（元认知赛道）—— Kaggle / Google DeepMind 黑客松 "Measuring Progress Toward AGI: Cognitive Abilities"' +
     '（为学习、元认知、社会认知等认知能力设计评测基准） <a href="https://doi.org/10.34740/kaggle/w/77513">[证书]</a>',
-  'awards.2': '第十一届全国大学生生物医学工程创新设计竞赛 三等奖（面向特种车辆驾驶员久坐疲劳干预的电热腰带） ' +
+  'awards.3': '第十一届全国大学生生物医学工程创新设计竞赛 三等奖（面向特种车辆驾驶员久坐疲劳干预的电热腰带） ' +
     '<a href="images/bme-competition-2026-certificate.png">[证书]</a>',
-  'awards.3': '西安交通大学钱学森学院 2026 届荣誉毕业生优秀代表',
-  'awards.4': 'Kaggle Deep Past Challenge —— 阿卡德语至英语翻译（4000 年前古亚述楔形文字的机器翻译）',
-  'awards.5': '西安交通大学 2024–2025 学年社会活动先进个人',
-  'awards.6': '第十三届"中国软件杯"大学生软件设计大赛 三等奖',
-  'awards.7': '美国大学生数学建模竞赛（MCM）H 奖',
-  'awards.8': '"外研社·国才杯"全国大学生外语能力大赛（英语写作）银奖',
+  'awards.4': '西安交通大学钱学森学院 2026 届荣誉毕业生优秀代表',
+  'awards.5': 'Kaggle Deep Past Challenge —— 阿卡德语至英语翻译（4000 年前古亚述楔形文字的机器翻译）',
+  'awards.6': '西安交通大学 2024–2025 学年社会活动先进个人',
+  'awards.7': '第十三届"中国软件杯"大学生软件设计大赛 三等奖',
+  'awards.8': '美国大学生数学建模竞赛（MCM）H 奖',
+  'awards.9': '"外研社·国才杯"全国大学生外语能力大赛（英语写作）银奖',
 
   'services.title': '学术服务',
   'services.reviewer': '审稿人',

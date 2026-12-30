@@ -67,6 +67,8 @@ const I18N_ZH = {
   'services.reviewer.2': 'CVPR 2027（审稿 1 篇）',
   'services.volunteer': '志愿者',
   'services.volunteer.1': '第二届中国具身智能与系统大会（CEAIS 2025）"情感具身智能"分论坛志愿者，中国西安，2025 年 11 月',
+  'services.studentUnion': '研究生会',
+  'services.studentUnion.1': '西安交通大学人工智能学院研究生会院级常务代表（2026–2027）',
 
   'misc.title': '其他',
   'misc.1': '曾受 Douglas Hofstadter 与 Karl Friston 启发',
